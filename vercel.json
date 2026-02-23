@@ -1,0 +1,13 @@
+{
+  "buildCommand": "",
+  "env": {},
+  "framework": "html",
+  "public": true,
+  "regions": ["iad1"],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

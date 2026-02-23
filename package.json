@@ -1,0 +1,18 @@
+{
+  "name": "yuvraj-travels",
+  "version": "1.0.0",
+  "description": "Yuvraj Travels - Premium outstation trips and car rentals across India",
+  "main": "yuvrajtravels.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "travels",
+    "car-rental",
+    "outstation",
+    "india"
+  ],
+  "author": "Yuvraj Travels",
+  "license": "MIT"
+}

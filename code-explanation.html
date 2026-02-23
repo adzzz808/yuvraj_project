@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Code Explanation | Yuvraj Travels</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .code-section {
+            background: #f5f5f5;
+            border-left: 4px solid var(--brand);
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+        
+        .code-block {
+            background: #282c34;
+            color: #abb2bf;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .code-block code {
+            color: inherit;
+        }
+        
+        .keyword { color: #c678dd; }
+        .string { color: #98c379; }
+        .tag { color: #e06c75; }
+        .attr { color: #d19a66; }
+        .comment { color: #5c6370; font-style: italic; }
+        
+        .explanation {
+            background: #e8f4f8;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            line-height: 1.6;
+        }
+        
+        .file-name {
+            background: var(--brand);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px 0;
+            font-size: 12px;
+        }
+        
+        h2 {
+            color: var(--brand);
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+        
+        h3 {
+            color: var(--ink);
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .toc {
+            background: var(--muted);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .toc li {
+            margin: 8px 0;
+        }
+        
+        .toc a {
+            color: var(--brand);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .toc a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-wrap">
+            <a class="brand" href="yuvrajtravels.html">Yuvraj Travels</a>
+            <nav class="nav">
+                <a href="yuvrajtravels.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a class="active" href="code-explanation.html">Code Explanation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="background: linear-gradient(135deg, var(--brand) 0%, #ff7a5c 100%); color: white; padding: 60px 0;">
+            <div class="container">
+                <h1 style="color: white; margin-bottom: 10px;">Code Explanation & Architecture</h1>
+                <p class="lead" style="color: rgba(255,255,255,0.9);">Learn how Yuvraj Travels website is built - Perfect for teaching and presentations</p>
+            </div>
+        </section>
+
+        <section class="container" style="padding: 60px 0;">
+            <div class="toc">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="#overview">Project Overview</a></li>
+                    <li><a href="#html-structure">HTML Structure</a></li>
+                    <li><a href="#css-styling">CSS Styling</a></li>
+                    <li><a href="#project-files">Project Files</a></li>
+                    <li><a href="#deployment">Deployment Setup</a></li>
+                </ul>
+            </div>
+
+            <!-- Project Overview -->
+            <div id="overview" class="code-section">
+                <h2>📋 Project Overview</h2>
+                <p><strong>Yuvraj Travels</strong> is a modern, responsive website built with vanilla HTML, CSS, and JavaScript. It showcases a premium travel and car rental service across India.</p>
+                
+                <h3>Key Features:</h3>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>✅ Fully responsive design (mobile, tablet, desktop)</li>
+                    <li>✅ Modern UI with gradient backgrounds and smooth animations</li>
+                    <li>✅ Service showcase with cards and pricing</li>
+                    <li>✅ Contact form for inquiries</li>
+                    <li>✅ SEO optimized</li>
+                    <li>✅ Zero dependencies (vanilla HTML/CSS)</li>
+                </ul>
+            </div>
+
+            <!-- HTML Structure -->
+            <div id="html-structure" class="code-section">
+                <h2>🏗️ HTML Structure</h2>
+                
+                <h3>Basic Page Template (yuvrajtravels.html)</h3>
+                <div class="file-name">yuvrajtravels.html</div>
+                <div class="code-block"><code><span class="tag">&lt;!doctype html&gt;</span>
+<span class="tag">&lt;html</span> <span class="attr">lang</span>=<span class="string">"en"</span><span class="tag">&gt;</span>
+<span class="tag">&lt;head&gt;</span>
+    <span class="tag">&lt;meta</span> <span class="attr">charset</span>=<span class="string">"utf-8"</span> <span class="tag">/&gt;</span>
+    <span class="tag">&lt;meta</span> <span class="attr">name</span>=<span class="string">"viewport"</span> 
+          <span class="attr">content</span>=<span class="string">"width=device-width, initial-scale=1"</span> <span class="tag">/&gt;</span>
+    <span class="tag">&lt;title&gt;</span>Yuvraj Travels | Home<span class="tag">&lt;/title&gt;</span>
+    <span class="tag">&lt;link</span> <span class="attr">rel</span>=<span class="string">"stylesheet"</span> 
+          <span class="attr">href</span>=<span class="string">"styles.css"</span> <span class="tag">/&gt;</span>
+<span class="tag">&lt;/head&gt;</span></code></div>
+
+                <div class="explanation">
+                    <strong>What's happening here?</strong><br>
+                    1. <code>&lt;!doctype html&gt;</code> - Tells browser this is HTML5<br>
+                    2. <code>&lt;meta charset="utf-8"&gt;</code> - Ensures special characters display correctly<br>
+                    3. <code>&lt;meta viewport&gt;</code> - Makes site responsive on mobile devices<br>
+                    4. <code>&lt;link rel="stylesheet"&gt;</code> - Links external CSS file for styling
+                </div>
+
+                <h3>Header & Navigation</h3>
+                <div class="code-block"><code><span class="tag">&lt;header</span> <span class="attr">class</span>=<span class="string">"site-header"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="string">"container header-wrap"</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;a</span> <span class="attr">class</span>=<span class="string">"brand"</span> 
+           <span class="attr">href</span>=<span class="string">"yuvrajtravels.html"</span><span class="tag">&gt;</span>
+            Yuvraj Travels
+        <span class="tag">&lt;/a&gt;</span>
+        <span class="tag">&lt;nav</span> <span class="attr">class</span>=<span class="string">"nav"</span><span class="tag">&gt;</span>
+            <span class="tag">&lt;a</span> <span class="attr">href</span>=<span class="string">"yuvrajtravels.html"</span><span class="tag">&gt;</span>Home<span class="tag">&lt;/a&gt;</span>
+            <span class="tag">&lt;a</span> <span class="attr">href</span>=<span class="string">"services.html"</span><span class="tag">&gt;</span>Services<span class="tag">&lt;/a&gt;</span>
+            <span class="tag">&lt;a</span> <span class="attr">href</span>=<span class="string">"contact.html"</span><span class="tag">&gt;</span>Contact<span class="tag">&lt;/a&gt;</span>
+        <span class="tag">&lt;/nav&gt;</span>
+    <span class="tag">&lt;/div&gt;</span>
+<span class="tag">&lt;/header&gt;</span></code></div>
+
+                <div class="explanation">
+                    <strong>Key elements:</strong><br>
+                    • <code>header.site-header</code> - Navigation bar wrapper<br>
+                    • <code>.container</code> - Centers content and sets max-width<br>
+                    • <code>.brand</code> - Logo/company name<br>
+                    • <code>nav.nav</code> - Navigation menu with links to all pages
+                </div>
+
+                <h3>Hero Section (Call-to-Action)</h3>
+                <div class="code-block"><code><span class="tag">&lt;section</span> <span class="attr">class</span>=<span class="string">"hero"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="string">"container hero-grid"</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;div&gt;</span>
+            <span class="tag">&lt;p</span> <span class="attr">class</span>=<span class="string">"eyebrow"</span><span class="tag">&gt;</span>
+                Trusted by families &amp; businesses
+            <span class="tag">&lt;/p&gt;</span>
+            <span class="tag">&lt;h1&gt;</span>
+                Comfortable, on-time travel across India.
+            <span class="tag">&lt;/h1&gt;</span>
+            <span class="tag">&lt;p</span> <span class="attr">class</span>=<span class="string">"lead"</span><span class="tag">&gt;</span>
+                Premium outstation trips, airport transfers...
+            <span class="tag">&lt;/p&gt;</span>
+        <span class="tag">&lt;/div&gt;</span>
+    <span class="tag">&lt;/div&gt;</span>
+<span class="tag">&lt;/section&gt;</span></code></div>
+
+                <div class="explanation">
+                    <strong>Purpose:</strong><br>
+                    • <code>.hero-grid</code> - Uses CSS Grid for layout<br>
+                    • <code>.eyebrow</code> - Small tagline text<br>
+                    • <code>&lt;h1&gt;</code> - Main headline (good for SEO)<br>
+                    • <code>.lead</code> - Larger descriptive paragraph
+                </div>
+            </div>
+
+            <!-- CSS Styling -->
+            <div id="css-styling" class="code-section">
+                <h2>🎨 CSS Styling System</h2>
+
+                <h3>CSS Variables (Theme Colors)</h3>
+                <div class="file-name">styles.css</div>
+                <div class="code-block"><code><span class="keyword">:root</span> {
+  <span class="attr">color-scheme</span>: light;
+  <span class="attr">--brand</span>: <span class="string">#f05a28</span>;  <span class="comment">/* Orange primary color */</span>
+  <span class="attr">--brand-dark</span>: <span class="string">#cf4a1f</span>;  <span class="comment">/* Darker orange */</span>
+  <span class="attr">--ink</span>: <span class="string">#1f2937</span>;  <span class="comment">/* Dark text color */</span>
+  <span class="attr">--text</span>: <span class="string">#4b5563</span>;  <span class="comment">/* Body text color */</span>
+  <span class="attr">--bg</span>: <span class="string">#f9fafb</span>;  <span class="comment">/* Background color */</span>
+  <span class="attr">--card</span>: <span class="string">#ffffff</span>;  <span class="comment">/* Card background */</span>
+  <span class="attr">--shadow</span>: <span class="string">0 16px 40px rgba(15, 23, 42, 0.08)</span>;
+  <span class="attr">--radius</span>: <span class="string">18px</span>;  <span class="comment">/* Border radius */</span>
+}</code></div>
+
+                <div class="explanation">
+                    <strong>Why CSS Variables?</strong><br>
+                    ✅ <strong>Consistency:</strong> Use the same colors everywhere<br>
+                    ✅ <strong>Maintainability:</strong> Change colors in one place<br>
+                    ✅ <strong>Theme switching:</strong> Easy to create light/dark modes<br>
+                    <br>
+                    <strong>Usage:</strong> Instead of writing <code>#f05a28</code> everywhere, write <code>var(--brand)</code>
+                </div>
+
+                <h3>Responsive Container</h3>
+                <div class="code-block"><code><span class="keyword">.container</span> {
+  <span class="attr">width</span>: <span class="string">100%</span>;
+  <span class="attr">max-width</span>: <span class="string">1200px</span>;  <span class="comment">/* Limits width on large screens */</span>
+  <span class="attr">margin</span>: <span class="string">0 auto</span>;  <span class="comment">/* Centers content */</span>
+  <span class="attr">padding</span>: <span class="string">0 20px</span>;  <span class="comment">/* Side padding on mobile */</span>
+}</code></div>
+
+                <div class="explanation">
+                    <strong>How it works:</strong><br>
+                    • On small screens (phone): Takes full width minus 20px padding<br>
+                    • On large screens (desktop): Centers with max-width of 1200px<br>
+                    • This is the secret to responsive design!
+                </div>
+
+                <h3>Hero Section Styling</h3>
+                <div class="code-block"><code><span class="keyword">.hero</span> {
+  <span class="attr">background</span>: <span class="string">linear-gradient(135deg, var(--brand) 0%, #ff7a5c 100%)</span>;
+  <span class="attr">padding</span>: <span class="string">120px 0</span>;
+  <span class="attr">color</span>: <span class="string">white</span>;
+  <span class="attr">min-height</span>: <span class="string">100vh</span>;  <span class="comment">/* Full viewport height */</span>
+}
+
+<span class="keyword">.hero-grid</span> {
+  <span class="attr">display</span>: <span class="string">grid</span>;
+  <span class="attr">grid-template-columns</span>: <span class="string">1fr 1fr</span>;  <span class="comment">/* 2 equal columns */</span>
+  <span class="attr">gap</span>: <span class="string">60px</span>;
+}</code></div>
+
+                <div class="explanation">
+                    <strong>Modern Layout Techniques:</strong><br>
+                    • <code>linear-gradient()</code> - Creates smooth color transition from top-left to bottom-right<br>
+                    • <code>grid-template-columns: 1fr 1fr</code> - 2 equal columns (scales automatically)<br>
+                    • <code>min-height: 100vh</code> - Takes at least full screen height
+                </div>
+            </div>
+
+            <!-- Project Files -->
+            <div id="project-files" class="code-section">
+                <h2>📁 Project File Structure</h2>
+                <div class="code-block"><code>yuvraj_travels/
+├── yuvrajtravels.html      <span class="comment"># Home page</span>
+├── services.html           <span class="comment"># Services & pricing</span>
+├── contact.html            <span class="comment"># Contact form</span>
+├── code-explanation.html   <span class="comment"># This teaching page</span>
+├── styles.css              <span class="comment"># All styling</span>
+├── package.json            <span class="comment"># Project metadata</span>
+├── vercel.json             <span class="comment"># Deployment config</span>
+├── README.md               <span class="comment"># Project info</span>
+└── .gitignore              <span class="comment"># Files to ignore in Git</span></code></div>
+
+                <div class="explanation">
+                    <strong>What each file does:</strong><br>
+                    • <code>*.html</code> - Web pages (content)<br>
+                    • <code>styles.css</code> - Styling for all pages<br>
+                    • <code>package.json</code> - Tells Vercel this is a web project<br>
+                    • <code>vercel.json</code> - Deployment instructions<br>
+                    • <code>.gitignore</code> - Tells Git which files to skip
+                </div>
+            </div>
+
+            <!-- Deployment Setup -->
+            <div id="deployment" class="code-section">
+                <h2>🚀 Deployment Setup</h2>
+
+                <h3>package.json (Project Configuration)</h3>
+                <div class="code-block"><code>{
+  <span class="string">"name"</span>: <span class="string">"yuvraj-travels"</span>,
+  <span class="string">"version"</span>: <span class="string">"1.0.0"</span>,
+  <span class="string">"description"</span>: <span class="string">"Yuvraj Travels - Premium car rental"</span>,
+  <span class="string">"main"</span>: <span class="string">"yuvrajtravels.html"</span>,
+  <span class="string">"scripts"</span>: {
+    <span class="string">"dev"</span>: <span class="string">"python3 -m http.server 3000"</span>
+  }
+}</code></div>
+
+                <div class="explanation">
+                    <strong>Key fields:</strong><br>
+                    • <code>name</code> - Project identifier<br>
+                    • <code>version</code> - Semantic versioning (major.minor.patch)<br>
+                    • <code>main</code> - Entry point (home page)<br>
+                    • <code>scripts</code> - Commands to run (npm run dev)
+                </div>
+
+                <h3>vercel.json (Deployment Instructions)</h3>
+                <div class="code-block"><code>{
+  <span class="string">"buildCommand"</span>: <span class="string">""</span>,  <span class="comment">/* No build needed */</span>
+  <span class="string">"framework"</span>: <span class="string">"html"</span>,  <span class="comment">/* Static HTML project */</span>
+  <span class="string">"public"</span>: <span class="boolean">true</span>,  <span class="comment">/* Publicly accessible */</span>
+  <span class="string">"routes"</span>: [
+    {
+      <span class="string">"src"</span>: <span class="string">"/(.*)"</span>,
+      <span class="string">"dest"</span>: <span class="string">"/$1"</span>
+    }
+  ]
+}</code></div>
+
+                <div class="explanation">
+                    <strong>What Vercel does:</strong><br>
+                    ✅ Detects static HTML project<br>
+                    ✅ No build/compilation needed<br>
+                    ✅ Routes all requests to corresponding files<br>
+                    ✅ Automatically deploys when you push to GitHub
+                </div>
+
+                <h3>Deployment Steps</h3>
+                <ol style="margin-left: 20px; line-height: 2;">
+                    <li><strong>Push to GitHub:</strong> <code>git push</code></li>
+                    <li><strong>Go to Vercel.com:</strong> Sign up with GitHub</li>
+                    <li><strong>Import Project:</strong> Select yuvraj_project repo</li>
+                    <li><strong>Deploy:</strong> Click "Deploy" button</li>
+                    <li><strong>Live!</strong> Your site is now on the internet 🎉</li>
+                </ol>
+            </div>
+
+            <!-- Learning Resources -->
+            <div class="code-section" style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); border-left-color: #009688;">
+                <h2 style="color: #00695c;">💡 Key Concepts for Teaching</h2>
+                
+                <h3>Responsive Design</h3>
+                <p>The site adapts to different screen sizes using:</p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li><strong>Flexbox:</strong> For alignment and spacing</li>
+                    <li><strong>CSS Grid:</strong> For complex layouts</li>
+                    <li><strong>Media Queries:</strong> For device-specific styles</li>
+                    <li><strong>Viewport Meta Tag:</strong> Tells mobile browsers to not zoom out</li>
+                </ul>
+
+                <h3>Best Practices Used</h3>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>✅ Semantic HTML (proper tags for content type)</li>
+                    <li>✅ CSS Variables (easy theme changes)</li>
+                    <li>✅ Mobile-first approach (works on all devices)</li>
+                    <li>✅ Accessibility (proper heading hierarchy)</li>
+                    <li>✅ Performance (no unnecessary dependencies)</li>
+                    <li>✅ Git versioning (track changes over time)</li>
+                </ul>
+
+                <h3>Real-World Applications</h3>
+                <p style="margin-top: 10px;">This same architecture is used by:</p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Portfolio websites</li>
+                    <li>Landing pages</li>
+                    <li>Blogs and documentation</li>
+                    <li>Small business websites</li>
+                    <li>Educational platforms</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: var(--ink); color: white; padding: 40px 0; text-align: center; margin-top: 60px;">
+        <div class="container">
+            <p>&copy; 2025 Yuvraj Travels. All rights reserved.</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Built with HTML, CSS, and Git | Deployed on Vercel</p>
+        </div>
+    </footer>
+</body>
+</html>
